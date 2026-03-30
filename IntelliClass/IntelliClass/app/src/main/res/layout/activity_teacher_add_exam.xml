@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FAF7FF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧾 Create New Exam"
+            android:textColor="#4B0082"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Class Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Class"
+            android:textColor="#333"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerClass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Subject Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Subject"
+            android:textColor="#333"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Exam Type -->
+        <EditText
+            android:id="@+id/etExamType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Exam Type (e.g., Midterm, Final)"
+            android:backgroundTint="#6A5ACD"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Date Picker -->
+        <EditText
+            android:id="@+id/etExamDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select Exam Date"
+            android:focusable="false"
+            android:backgroundTint="#6A5ACD"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Start Time -->
+        <EditText
+            android:id="@+id/etStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select Start Time"
+            android:focusable="false"
+            android:backgroundTint="#6A5ACD"
+            android:layout_marginBottom="12dp" />
+
+        <!-- End Time -->
+        <EditText
+            android:id="@+id/etEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select End Time"
+            android:focusable="false"
+            android:backgroundTint="#6A5ACD"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Syllabus -->
+        <EditText
+            android:id="@+id/etSyllabus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Syllabus Details"
+            android:lines="4"
+            android:gravity="top"
+            android:backgroundTint="#6A5ACD"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSaveExam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Exam"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6A5ACD"
+            android:padding="10dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_marginBottom="12dp" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:foreground="?attr/selectableItemBackground"
+    android:background="@drawable/card_white" android:padding="12dp">
+
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvPreview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#083b37" android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_alignParentEnd="true"
+            android:text="Delete" android:layout_width="100dp" android:layout_height="40dp"
+            android:layout_marginTop="8dp" android:layout_below="@id/tvPreview"
+            android:textColor="@android:color/white" android:backgroundTint="#D32F2F"/>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
+

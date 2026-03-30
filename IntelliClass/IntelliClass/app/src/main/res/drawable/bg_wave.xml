@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+
+    <!-- Background gradient -->
+    <path
+        android:fillColor="#4B0082"
+        android:pathData="M0,0h1080v1920H0z" />
+
+    <!-- Top wave layer -->
+    <path
+        android:fillColor="#5C0BBF"
+        android:pathData="M0,600 C250,480 800,720 1080,500 V0 H0 Z" />
+
+    <!-- Slight overlay for smoothness -->
+    <path
+        android:fillColor="#6610F2"
+        android:fillAlpha="0.2"
+        android:pathData="M0,700 C300,600 700,800 1080,600 V0 H0 Z" />
+</vector>
+

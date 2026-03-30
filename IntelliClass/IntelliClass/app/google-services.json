@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "285717030635",
+    "project_id": "intelliclass-f38c0",
+    "storage_bucket": "intelliclass-f38c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285717030635:android:19c88b301a2042a06800ae",
+        "android_client_info": {
+          "package_name": "com.example.intelliclass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJpIAT_w2njo2gxJth-PSOZ9TmUMpTJgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

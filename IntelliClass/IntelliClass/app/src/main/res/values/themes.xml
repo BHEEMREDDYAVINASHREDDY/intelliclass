@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.IntelliClass" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:screenOrientation">portrait</item>
+    </style>
+
+    <style name="Theme.IntelliClass" parent="Base.Theme.IntelliClass" />
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">IntelliClass</string>
+    <string-array name="languages">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>తెలుగు</item>
+        <item>മലയാളം</item>
+    </string-array>
+    <string-array name="options_array">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+    </string-array>
+    <string name="attempt_quiz">Attempt Quiz</string>
+    <string name="option_a">Option A</string>
+    <string name="option_b">Option B</string>
+    <string name="option_c">Option C</string>
+    <string name="option_d">Option D</string>
+
+
+</resources>
